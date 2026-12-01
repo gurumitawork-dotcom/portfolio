@@ -29,8 +29,7 @@ const SERVICES_LINKS = [
 ];
 
 const PATIENT_LINKS = [
-  { label: "Request an Appointment", to: "/contact#appointment" },
-  { label: "Call the Office", href: CLINIC_PHONE_HREF },
+  { label: "Book Appointment", href: CLINIC_PHONE_HREF },
   { label: "Location & Directions", to: "/contact#location" },
   { label: "Office Hours", to: "/contact" },
   { label: "Research & Publications", to: "/publications" },

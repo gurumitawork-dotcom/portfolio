@@ -63,7 +63,7 @@ export default function AppointmentForm() {
 
   return (
     <form onSubmit={handleSubmit} className="glass-card p-6 sm:p-8">
-      <p className="eyebrow">Request an appointment</p>
+      <p className="eyebrow">Book an appointment</p>
       <h2 className="mt-2 text-xl font-semibold sm:text-2xl">Tell us a bit about your visit</h2>
       <p className="mt-2 text-sm leading-relaxed text-slate-600">
         There is no online booking backend. Submit opens your email so you can send the details, or call the office
@@ -109,7 +109,7 @@ export default function AppointmentForm() {
           Email this request <ArrowRight size={16} />
         </button>
         <a href={CLINIC_PHONE_HREF} className="btn-outline w-full sm:w-auto">
-          <Phone size={16} /> Call {OFFICE.phone}
+          <Phone size={16} /> Book Appointment · {OFFICE.phone}
         </a>
       </div>
     </form>

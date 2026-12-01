@@ -35,7 +35,7 @@ const GROUPS = [
   {
     title: "For patients",
     links: [
-      { to: "/contact#appointment", label: "Request an Appointment", note: "Send a request by email" },
+      { to: "/contact#appointment", label: "Book Appointment", note: "Send a request by email" },
       { to: "/contact#location", label: "Location & Directions", note: "Map to White River Health Cardiology" },
     ],
   },

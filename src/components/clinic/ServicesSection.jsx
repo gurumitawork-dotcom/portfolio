@@ -303,7 +303,7 @@ export default function ServicesSection() {
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-crimson-600 via-[#b32b35] to-rose-600 px-5 py-3 text-[13.5px] font-bold text-white shadow-[0_4px_24px_rgba(179,43,53,0.5)] transition-all duration-200 hover:from-crimson-500 hover:to-rose-500 hover:shadow-[0_6px_32px_rgba(179,43,53,0.7)] focus:outline-none"
               >
                 <Phone size={15} />
-                <span>Call Clinic</span>
+                <span>Book Appointment</span>
               </motion.a>
             </div>
           </div>
@@ -455,7 +455,7 @@ export default function ServicesSection() {
                     href={CLINIC_PHONE_HREF}
                     className="btn-primary justify-center text-xs"
                   >
-                    <Phone size={14} /> Schedule Consultation
+                    <Phone size={14} /> Book Appointment
                   </motion.a>
                 </div>
               </div>

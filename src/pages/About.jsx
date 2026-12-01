@@ -4,14 +4,25 @@ import AboutPractice from "../components/clinic/AboutPractice.jsx";
 import Reveal from "../components/ui/Reveal.jsx";
 import CommitmentGrid from "../components/clinic/CommitmentGrid.jsx";
 import IconBadge from "../components/ui/IconBadge.jsx";
-import { BadgeCheck, ChevronRight, GraduationCap, HeartPulse, Route, ShieldAlert } from "lucide-react";
+import ProficiencyDots from "../components/ui/ProficiencyDots.jsx";
+import {
+  BadgeCheck,
+  ChevronRight,
+  CircleCheck,
+  GraduationCap,
+  HeartPulse,
+  Route,
+  ShieldAlert,
+  ShieldCheck,
+} from "lucide-react";
 import {
   FOCUS_AREAS,
   RESEARCH_METRICS,
   RESEARCH_SOURCE,
   TEACHING_FACTS,
 } from "../data/profile.js";
-import { TRAINING_GROUPS, DEGREES, BOARD_CERTIFICATION } from "../data/training.js";
+import { TRAINING_GROUPS, DEGREES, BOARD_CERTIFICATION, LICENSURE } from "../data/training.js";
+import { VOLUNTEER, LANGUAGES, HOBBY_LIST } from "../data/recognition.js";
 import { structuralHeartGlow } from "../assets/images/index.js";
 
 const FELLOWSHIPS = TRAINING_GROUPS.find((g) => g.heading === "Fellowships")?.entries ?? [];
@@ -200,6 +211,77 @@ export default function About() {
               </Link>
             </div>
           </Reveal>
+        </div>
+      </section>
+
+      <section id="beyond-the-clinic" className="py-14 sm:py-16">
+        <div className="container-lg">
+          <Reveal className="mb-8">
+            <p className="eyebrow">Beyond the clinic</p>
+            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Volunteer service &amp; interests</h2>
+          </Reveal>
+
+          <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+            <Reveal className="glass-card p-5 sm:p-8">
+              <h3 className="mb-5 text-base font-semibold text-navy-900">Volunteer service</h3>
+              <div className="relative space-y-5 border-l border-slate-200 pl-6">
+                {VOLUNTEER.map((v, i) => (
+                  <div key={i} className="relative">
+                    <span className="absolute -left-[27px] top-1.5 h-2 w-2 rounded-full bg-crimson-500 ring-4 ring-white" />
+                    <span className="inline-block rounded-full bg-crimson-50 px-2.5 py-0.5 text-xs font-bold text-crimson-700">
+                      {v.date}
+                    </span>
+                    <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{v.body}</p>
+                  </div>
+                ))}
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.08} className="glass-card p-5 sm:p-8">
+              <h3 className="mb-5 text-base font-semibold text-navy-900">Languages</h3>
+              <ul className="space-y-4">
+                {LANGUAGES.map((l, i) => (
+                  <li key={i} className="flex items-center gap-3">
+                    <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-navy-900 text-[10px] font-bold text-white">
+                      {l.code}
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-baseline justify-between gap-2">
+                        <span className="text-sm font-medium text-slate-800">{l.lang}</span>
+                        <span className="whitespace-nowrap text-[11px] text-slate-500">{l.level}</span>
+                      </div>
+                      <div className="mt-1.5">
+                        <ProficiencyDots level={l.score} />
+                      </div>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              <h3 className="mt-8 text-base font-semibold text-navy-900">Hobbies &amp; interests</h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {HOBBY_LIST.map((h) => (
+                  <span key={h} className="rounded-full border border-crimson-200/80 bg-crimson-50 px-3.5 py-1.5 text-sm text-navy-900">
+                    {h}
+                  </span>
+                ))}
+              </div>
+
+              <h3 className="mt-8 flex items-center gap-2 text-base font-semibold text-navy-900">
+                <ShieldCheck size={16} className="text-crimson-600" /> Licensure &amp; certification
+              </h3>
+              <ul className="mt-3 space-y-2.5">
+                {LICENSURE.map((l) => (
+                  <li key={l.title} className="flex items-baseline justify-between gap-3 text-sm">
+                    <span className="flex items-center gap-2 text-slate-700">
+                      <CircleCheck size={14} className="shrink-0 text-crimson-600/70" />
+                      {l.title}
+                    </span>
+                    {l.date && <span className="whitespace-nowrap text-xs text-slate-500">{l.date}</span>}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
         </div>
       </section>
     </>

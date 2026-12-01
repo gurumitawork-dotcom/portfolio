@@ -40,13 +40,13 @@ export default function ContactBanner() {
           <p className="eyebrow">Get in touch</p>
           <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">Contact Us</h1>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-600 sm:text-base">
-            White River Health Cardiology is your partner in care. Call the office or send a note to schedule an
-            appointment.
+            White River Health Cardiology is your partner in care. Book an appointment by phone or send us a
+            note.
           </p>
 
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a href={CLINIC_PHONE_HREF} className="btn-primary">
-              <Phone size={16} /> Call the office
+              <Phone size={16} /> Book Appointment
             </a>
             <a href={DIRECTIONS_HREF} target="_blank" rel="noreferrer" className="btn-outline">
               <Navigation size={16} /> Get directions

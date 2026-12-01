@@ -117,7 +117,7 @@ export default function Services() {
                       href={CLINIC_PHONE_HREF}
                       className="btn-outline mt-6 w-full justify-center text-[13px] sm:w-auto"
                     >
-                      <Phone size={14} /> Schedule consultation
+                      <Phone size={14} /> Book Appointment
                     </a>
                   </div>
                 </article>

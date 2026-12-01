@@ -190,6 +190,6 @@ export const PAGE_META = {
   "/contact": {
     title: "Contact | White River Health Cardiology | Batesville, AR 72501",
     description:
-      "Request an appointment or call White River Health Cardiology at 870-262-1600. 16 Hospital Circle, Batesville, Arkansas.",
+      "Book an appointment with White River Health Cardiology at 870-262-1600. 16 Hospital Circle, Batesville, Arkansas.",
   },
 };
